@@ -3,10 +3,10 @@ import { Users, Target, Eye, Award } from 'lucide-react';
 export default function AboutPage() {
   const team = [
     { name: "Celio Benhami Junior", ra: "246625", role: "Liderança" },
-    { name: "Yoon Soon Jung", ra: "213087", role: "Design" },
-    { name: "Tammy Kojima", ra: "213792", role: "Pesquisa" },
     { name: "Pedro dos Santos Conceição", ra: "195514", role: "Estratégia" },
     { name: "Roberto Kendy Hassobe", ra: "224141", role: "Desenvolvimento" },
+    { name: "Tammy Kojima", ra: "213792", role: "Design" },
+    { name: "Yoon Soon Jung", ra: "213087", role: "Pesquisa" },
   ];
 
   return (
