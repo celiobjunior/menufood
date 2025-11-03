@@ -22,8 +22,9 @@ export default function RestaurantCard({ restaurant }: RestaurantCardProps) {
             className="object-cover"
           />
           <Badge
-            variant={restaurant.isOpen ? 'success' : 'default'}
+            variant={restaurant.isOpen ? 'success' : 'warning'}
             className="absolute top-3 left-3"
+            icon
           >
             {restaurant.isOpen ? 'Aberto agora' : `Abre às ${restaurant.openTime}`}
           </Badge>

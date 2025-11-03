@@ -55,6 +55,103 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Timeline */}
+      <section className="container mx-auto px-4 py-16">
+        <h2 className="text-3xl font-bold text-center mb-4">Nossa Jornada</h2>
+        <p className="text-gray-600 text-center mb-16">
+          Do problema à solução: a evolução do Menu Food
+        </p>
+        <div className="max-w-4xl mx-auto">
+          <div className="relative">
+            {/* Timeline line */}
+            <div className="absolute left-8 md:left-1/2 top-0 bottom-0 w-0.5 bg-primary/20"></div>
+
+            {/* Timeline items */}
+            <div className="space-y-12">
+              {/* Item 1 */}
+              <div className="relative flex items-center md:justify-start">
+                <div className="flex items-start gap-6 md:gap-8 md:w-1/2">
+                  <div className="flex-shrink-0 w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white font-bold z-10 shadow-lg">
+                    01
+                  </div>
+                  <div className="bg-white p-6 rounded-lg shadow-md flex-1 md:mr-12">
+                    <h3 className="font-semibold text-lg mb-2">Identificação do Problema</h3>
+                    <p className="text-gray-600 text-sm mb-2">
+                      Pesquisa revelou que 80% dos usuários já desistiram de ir a um restaurante por falta de informações
+                    </p>
+                    <span className="text-xs text-primary font-medium">Agosto 2024</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Item 2 */}
+              <div className="relative flex items-center md:justify-end">
+                <div className="flex items-start gap-6 md:gap-8 md:w-1/2 md:flex-row-reverse md:text-right">
+                  <div className="flex-shrink-0 w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white font-bold z-10 shadow-lg">
+                    02
+                  </div>
+                  <div className="bg-white p-6 rounded-lg shadow-md flex-1 md:ml-12">
+                    <h3 className="font-semibold text-lg mb-2">Lean Canvas & Validação</h3>
+                    <p className="text-gray-600 text-sm mb-2">
+                      Modelagem do negócio e validação com 35 respostas e 3 entrevistas em profundidade
+                    </p>
+                    <span className="text-xs text-primary font-medium">Setembro 2024</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Item 3 */}
+              <div className="relative flex items-center md:justify-start">
+                <div className="flex items-start gap-6 md:gap-8 md:w-1/2">
+                  <div className="flex-shrink-0 w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white font-bold z-10 shadow-lg">
+                    03
+                  </div>
+                  <div className="bg-white p-6 rounded-lg shadow-md flex-1 md:mr-12">
+                    <h3 className="font-semibold text-lg mb-2">Design & Prototipação</h3>
+                    <p className="text-gray-600 text-sm mb-2">
+                      Criação da identidade visual e protótipos de alta fidelidade focados em UX
+                    </p>
+                    <span className="text-xs text-primary font-medium">Outubro 2024</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Item 4 */}
+              <div className="relative flex items-center md:justify-end">
+                <div className="flex items-start gap-6 md:gap-8 md:w-1/2 md:flex-row-reverse md:text-right">
+                  <div className="flex-shrink-0 w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white font-bold z-10 shadow-lg">
+                    04
+                  </div>
+                  <div className="bg-white p-6 rounded-lg shadow-md flex-1 md:ml-12">
+                    <h3 className="font-semibold text-lg mb-2">Desenvolvimento do MVP</h3>
+                    <p className="text-gray-600 text-sm mb-2">
+                      Construção da plataforma com Next.js focando em cardápios e preços transparentes
+                    </p>
+                    <span className="text-xs text-primary font-medium">Novembro 2024</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Item 5 */}
+              <div className="relative flex items-center md:justify-start">
+                <div className="flex items-start gap-6 md:gap-8 md:w-1/2">
+                  <div className="flex-shrink-0 w-16 h-16 bg-gradient-to-r from-primary to-orange-500 rounded-full flex items-center justify-center text-white font-bold z-10 shadow-lg">
+                    ✓
+                  </div>
+                  <div className="bg-gradient-to-r from-primary/5 to-orange-500/5 p-6 rounded-lg border-2 border-primary/20 flex-1 md:mr-12">
+                    <h3 className="font-semibold text-lg mb-2">Lançamento & Futuro</h3>
+                    <p className="text-gray-600 text-sm mb-2">
+                      Apresentação do projeto e coleta de feedback para próximas iterações
+                    </p>
+                    <span className="text-xs text-primary font-medium">Dezembro 2024</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Team */}
       <section className="bg-white py-16">
         <div className="container mx-auto px-4">

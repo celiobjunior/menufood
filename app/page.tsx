@@ -134,21 +134,76 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-gradient-to-r from-primary to-orange-500">
-        <div className="container mx-auto px-4 text-center text-white">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Pronto para descobrir seu próximo restaurante favorito?
-          </h2>
-          <p className="text-xl mb-8 opacity-90">
-            Junte-se a milhares de pessoas que já usam o Menu Food para encontrar os melhores
-            lugares para comer.
-          </p>
-          <button
-            onClick={() => router.push('/busca')}
-            className="bg-white text-primary px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition"
-          >
-            Começar Agora
-          </button>
+      <section className="relative py-20 bg-gradient-to-br from-primary via-orange-500 to-orange-600 overflow-hidden">
+        {/* Decorative elements */}
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-10 left-10 w-64 h-64 bg-white rounded-full blur-3xl"></div>
+          <div className="absolute bottom-10 right-10 w-96 h-96 bg-white rounded-full blur-3xl"></div>
+        </div>
+
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-4xl mx-auto text-center text-white">
+            {/* Badge */}
+            <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6">
+              <span className="text-2xl">🎉</span>
+              <span className="text-sm font-medium">Mais de 1.000 restaurantes cadastrados</span>
+            </div>
+
+            <h2 className="text-3xl md:text-5xl font-bold mb-6 leading-tight">
+              Pronto para descobrir seu próximo restaurante favorito?
+            </h2>
+            <p className="text-xl md:text-2xl mb-10 opacity-95 max-w-2xl mx-auto">
+              Junte-se a milhares de pessoas que já usam o Menu Food para encontrar os melhores lugares para comer.
+            </p>
+
+            {/* Stats */}
+            <div className="grid grid-cols-3 gap-6 mb-10 max-w-2xl mx-auto">
+              <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4">
+                <div className="text-3xl font-bold mb-1">1000+</div>
+                <div className="text-sm opacity-90">Restaurantes</div>
+              </div>
+              <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4">
+                <div className="text-3xl font-bold mb-1">50k+</div>
+                <div className="text-sm opacity-90">Usuários</div>
+              </div>
+              <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4">
+                <div className="text-3xl font-bold mb-1">4.8★</div>
+                <div className="text-sm opacity-90">Avaliação</div>
+              </div>
+            </div>
+
+            {/* CTA Buttons */}
+            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+              <button
+                onClick={() => router.push('/busca')}
+                className="bg-white text-primary px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition shadow-xl hover:shadow-2xl hover:scale-105 transform"
+              >
+                Começar Agora
+              </button>
+              <button
+                onClick={() => router.push('/sobre')}
+                className="border-2 border-white text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition"
+              >
+                Saiba Mais
+              </button>
+            </div>
+
+            {/* Trust badges */}
+            <div className="mt-10 flex flex-wrap gap-6 justify-center items-center text-sm opacity-80">
+              <div className="flex items-center gap-2">
+                <span>✓</span>
+                <span>100% Gratuito</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <span>✓</span>
+                <span>Sem cadastro necessário</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <span>✓</span>
+                <span>Informações sempre atualizadas</span>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
     </>
